@@ -16,7 +16,8 @@ test.describe("mobile navigation drawer", () => {
 
     const dialog = page.getByRole("dialog", { name: "Main navigation" });
     const closeButton = dialog.getByRole("button", { name: "Close navigation" });
-    const lastButton = dialog.getByRole("button", { name: "Log out", exact: true });
+    // The AGPL "Source code" link sits below Log out, so it is the last stop.
+    const lastButton = dialog.getByRole("link", { name: "Source code" });
     await expect(dialog).toBeVisible();
     await expect(closeButton).toBeFocused();
 
