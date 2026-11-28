@@ -274,13 +274,13 @@ router.post(
       try {
         await sendEmail(
           email,
-          "EMP Performance — Test Email",
+          "Pinaka Performance — Test Email",
           `<!DOCTYPE html>
 <html><body style="margin:0;padding:32px;font-family:sans-serif;background:#f4f5f7;">
   <div style="max-width:600px;margin:0 auto;background:#fff;border-radius:8px;padding:32px;box-shadow:0 1px 3px rgba(0,0,0,0.1);">
     <h2 style="color:#4f46e5;margin:0 0 16px;">Test Email Successful</h2>
     <p style="color:#374151;">Hi <strong>${name}</strong>,</p>
-    <p style="color:#374151;">This is a test email from EMP Performance. If you received this, your email configuration is working correctly.</p>
+    <p style="color:#374151;">This is a test email from Pinaka Performance. If you received this, your email configuration is working correctly.</p>
     <p style="color:#6b7280;font-size:13px;margin-top:24px;">Sent at ${new Date().toISOString()}</p>
   </div>
 </body></html>`,

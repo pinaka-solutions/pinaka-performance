@@ -370,7 +370,7 @@ async function deliverEvent(
     });
     httpStatus = response.status;
     if (!response.ok) {
-      throw new Error(`EMP Cloud webhook returned HTTP ${response.status}`);
+      throw new Error(`Pinaka HR webhook returned HTTP ${response.status}`);
     }
 
     const deliveredAt = now();

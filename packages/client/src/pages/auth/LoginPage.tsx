@@ -3,7 +3,8 @@ import { Link, useNavigate } from "react-router-dom";
 import { Target, Eye, EyeOff, Loader2, Building2 } from "lucide-react";
 import { useLogin } from "@/api/hooks";
 import { useAuthStore } from "@/lib/auth-store";
-import toast from "react-hot-toast";
+import toast from "react-hot-toast";
+import { SourceNotice } from "@/components/SourceNotice";
 
 // EMP Cloud SSO entry point — redirects to the dashboard which signs the user
 // in and bounces back with `?sso_token=...` (handled by SSOGate in App.tsx).
@@ -50,7 +51,7 @@ export function LoginPage() {
             <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white/20">
               <Target className="h-7 w-7 text-white" />
             </div>
-            <span className="text-2xl font-bold">EMP Performance</span>
+            <span className="text-2xl font-bold">Pinaka Performance</span>
           </div>
           <h2 className="text-3xl font-bold leading-tight mb-4">Drive employee performance</h2>
           <p className="text-brand-100 text-lg leading-relaxed">
@@ -75,7 +76,7 @@ export function LoginPage() {
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-600">
               <Target className="h-6 w-6 text-white" />
             </div>
-            <span className="text-xl font-bold text-gray-900">EMP Performance</span>
+            <span className="text-xl font-bold text-gray-900">Pinaka Performance</span>
           </div>
 
           <div className="rounded-xl border border-gray-200 bg-white p-6 shadow-sm">
@@ -151,7 +152,7 @@ export function LoginPage() {
               className="flex w-full items-center justify-center gap-2 rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50"
             >
               <Building2 className="h-4 w-4" />
-              Sign in with EMP Cloud
+              Sign in with Pinaka HR
             </button>
 
             <p className="mt-6 text-center text-sm text-gray-500">
@@ -162,7 +163,8 @@ export function LoginPage() {
             </p>
           </div>
 
-          <p className="mt-6 text-center text-xs text-gray-400">Part of the EMP HRMS ecosystem</p>
+          <p className="mt-6 text-center text-xs text-gray-400">Part of the Pinaka HR suite</p>
+<SourceNotice className="mt-2 text-center" />
         </div>
       </div>
     </div>

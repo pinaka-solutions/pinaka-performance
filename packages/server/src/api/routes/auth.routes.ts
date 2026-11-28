@@ -136,7 +136,7 @@ function passwordResetEmailHtml(resetUrl: string): string {
 <html><body style="margin:0;padding:32px;font-family:sans-serif;background:#f4f5f7;">
   <div style="max-width:600px;margin:0 auto;background:#fff;border-radius:8px;padding:32px;box-shadow:0 1px 3px rgba(0,0,0,0.1);">
     <h2 style="color:#4f46e5;margin:0 0 16px;">Reset your password</h2>
-    <p style="color:#374151;">We received a request to reset your EMP Performance password. Click the button below to choose a new one. This link expires in 1 hour.</p>
+    <p style="color:#374151;">We received a request to reset your Pinaka Performance password. Click the button below to choose a new one. This link expires in 1 hour.</p>
     <p style="margin:24px 0;"><a href="${resetUrl}" style="display:inline-block;background:#4f46e5;color:#fff;text-decoration:none;padding:12px 24px;border-radius:8px;font-weight:500;">Reset Password</a></p>
     <p style="color:#6b7280;font-size:13px;">If you didn't request this, you can safely ignore this email.</p>
   </div>
@@ -218,7 +218,7 @@ router.post("/forgot-password", async (req: Request, res: Response, next: NextFu
     if (result) {
       const resetUrl = `${config.appUrl}/reset-password?token=${encodeURIComponent(result.token)}`;
       try {
-        await sendEmail(result.email, "Reset your EMP Performance password", passwordResetEmailHtml(resetUrl));
+        await sendEmail(result.email, "Reset your Pinaka Performance password", passwordResetEmailHtml(resetUrl));
       } catch (mailErr) {
         logger.error("Failed to send password reset email:", mailErr);
       }

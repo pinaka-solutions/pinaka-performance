@@ -716,7 +716,7 @@ export async function sendLetter(
 
   if (!recipientEmail) {
     throw new ValidationError(
-      "Cannot send: the employee has no email address on record in EmpCloud",
+      "Cannot send: the employee has no email address on record in Pinaka HR",
     );
   }
 
@@ -728,14 +728,14 @@ export async function sendLetter(
     warning: "Warning Letter",
   };
 
-  const subject = `${TYPE_LABELS[letter.type]} — EMP Performance`;
+  const subject = `${TYPE_LABELS[letter.type]} — Pinaka Performance`;
   const body = `
     <p style="color:#374151;line-height:1.6;">Hi <strong>${escapeHtml(recipientName)}</strong>,</p>
     <p style="color:#374151;line-height:1.6;">A performance letter has been issued to you. The full text is below.</p>
     <div style="margin:16px 0;background:#f9fafb;border:1px solid #e5e7eb;border-radius:6px;padding:16px;white-space:pre-wrap;color:#111827;font-size:14px;line-height:1.6;">${escapeHtml(
       letter.content,
     )}</div>
-    <p style="color:#6b7280;font-size:13px;">You can also view this letter anytime under "My Letters" in EMP Performance.</p>
+    <p style="color:#6b7280;font-size:13px;">You can also view this letter anytime under "My Letters" in Pinaka Performance.</p>
   `;
 
   try {

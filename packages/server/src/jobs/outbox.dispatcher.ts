@@ -38,7 +38,7 @@ export function startOutboxDispatcher(): void {
   validateWebhookConfiguration();
 
   if (!config.empcloudWebhook.url) {
-    logger.info("EMP Cloud webhook is not configured; outbox dispatcher is idle");
+    logger.info("Pinaka HR webhook is not configured; outbox dispatcher is idle");
     return;
   }
 

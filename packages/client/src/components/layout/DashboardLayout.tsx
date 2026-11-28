@@ -36,7 +36,8 @@ import { BackToDashboard } from "@/components/BackToDashboard";
 import { NotificationBell } from "@/components/NotificationBell";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
-import type { CanonicalRole } from "@emp-performance/shared";
+import type { CanonicalRole } from "@emp-performance/shared";
+import { SourceNotice } from "@/components/SourceNotice";
 
 interface NavItem {
   to: string;
@@ -313,6 +314,7 @@ export function DashboardLayout() {
               </button>
             </div>
           )}
+          {!collapsed && <SourceNotice className="mt-2" />}
         </div>
       </div>
     );

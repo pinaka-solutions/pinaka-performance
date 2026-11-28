@@ -110,7 +110,7 @@ export const config = {
     port: parseInt(process.env.SMTP_PORT || "1025"),
     user: process.env.SMTP_USER || "",
     password: process.env.SMTP_PASSWORD || "",
-    from: process.env.SMTP_FROM || "performance@empcloud.com",
+    from: process.env.SMTP_FROM || "performance@pinakasolutions.io",
   },
 
   // Durable outbound EMP Cloud integration. Release events are first written

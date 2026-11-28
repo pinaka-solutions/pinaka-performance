@@ -293,7 +293,7 @@ describe("integration outbox", () => {
         status: "retry",
         attempts: 1,
         next_attempt_at: new Date(NOW.getTime() + 5000),
-        last_error: "EMP Cloud webhook returned HTTP 503",
+        last_error: "Pinaka HR webhook returned HTTP 503",
       }),
     );
     expect(mockLogDelivery).toHaveBeenCalledWith(
@@ -305,7 +305,7 @@ describe("integration outbox", () => {
         attempt_number: 1,
         result: "retry",
         http_status: 503,
-        error: "EMP Cloud webhook returned HTTP 503",
+        error: "Pinaka HR webhook returned HTTP 503",
       }),
     );
   });

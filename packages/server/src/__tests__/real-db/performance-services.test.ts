@@ -1284,7 +1284,7 @@ describe("EmailService (template rendering — no SMTP)", () => {
     // Simulate wrapInLayout
     const html = `<!DOCTYPE html><html><body><h1>EMP Performance</h1><h2>${title}</h2>${body}</body></html>`;
     expect(html).toContain("Review Deadline Approaching");
-    expect(html).toContain("EMP Performance");
+    expect(html).toContain("Pinaka Performance");
   });
 
   it("should format review reminder email", () => {

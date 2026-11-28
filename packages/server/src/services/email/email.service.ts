@@ -74,7 +74,7 @@ function wrapInLayout(title: string, body: string): string {
       <table width="600" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,0.1);">
         <!-- Header -->
         <tr><td style="background:#4f46e5;padding:24px 32px;">
-          <h1 style="margin:0;color:#ffffff;font-size:20px;font-weight:600;">EMP Performance</h1>
+          <h1 style="margin:0;color:#ffffff;font-size:20px;font-weight:600;">Pinaka Performance</h1>
         </td></tr>
         <!-- Body -->
         <tr><td style="padding:32px;">
@@ -83,7 +83,7 @@ function wrapInLayout(title: string, body: string): string {
         </td></tr>
         <!-- Footer -->
         <tr><td style="padding:16px 32px;background:#f9fafb;border-top:1px solid #e5e7eb;">
-          <p style="margin:0;color:#6b7280;font-size:12px;">This is an automated notification from EMP Performance. Please do not reply to this email.</p>
+          <p style="margin:0;color:#6b7280;font-size:12px;">This is an automated notification from Pinaka Performance. Please do not reply to this email.</p>
         </td></tr>
       </table>
     </td></tr>
@@ -230,7 +230,7 @@ export async function sendCycleLaunchedNotification(
         <p style="margin:4px 0 0;color:#064e3b;font-size:15px;font-weight:600;">${startDate} — ${endDate}</p>
       </td></tr>
     </table>
-    <p style="color:#374151;line-height:1.6;">Please log in to EMP Performance to view your review assignments and deadlines.</p>
+    <p style="color:#374151;line-height:1.6;">Please log in to Pinaka Performance to view your review assignments and deadlines.</p>
   `;
 
   const html = wrapInLayout("New Review Cycle Launched", body);

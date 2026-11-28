@@ -8,10 +8,10 @@ import { discoveredPaths } from "./route-recorder";
 const spec = {
   openapi: "3.0.3",
   info: {
-    title: "EMP Performance API",
+    title: "Pinaka Performance API",
     version: "1.0.0",
     description:
-      "Performance management module for the EMP HRMS ecosystem. Manages review cycles, goals/OKRs, competencies, PIPs, career paths, 1-on-1 meetings, feedback, peer reviews, and succession planning.",
+      "Performance management module for the Pinaka HR suite. Manages review cycles, goals/OKRs, competencies, PIPs, career paths, 1-on-1 meetings, feedback, peer reviews, and succession planning.",
   },
   servers: [{ url: "http://localhost:3002", description: "Local development" }],
   security: [{ bearerAuth: [] }],
@@ -47,7 +47,7 @@ const spec = {
       post: { tags: ["Auth"], summary: "Register a new organization", security: [], responses: { "201": { description: "Registered" } } },
     },
     "/api/v1/auth/sso": {
-      post: { tags: ["Auth"], summary: "SSO authentication via EMP Cloud token", security: [], responses: { "200": { description: "SSO login successful" } } },
+      post: { tags: ["Auth"], summary: "SSO authentication via Pinaka HR token", security: [], responses: { "200": { description: "SSO login successful" } } },
     },
     "/api/v1/auth/refresh-token": {
       post: { tags: ["Auth"], summary: "Refresh access token", security: [], responses: { "200": { description: "New tokens" } } },
@@ -907,7 +907,7 @@ export function swaggerUIHandler(_req: Request, res: Response) {
   );
   res.setHeader("Content-Type", "text/html");
   res.send(`<!DOCTYPE html>
-<html><head><title>EMP Performance API</title>
+<html><head><title>Pinaka Performance API</title>
 <link rel="stylesheet" href="/api/docs/ui/swagger-ui.css">
 </head><body>
 <div id="swagger-ui"></div>

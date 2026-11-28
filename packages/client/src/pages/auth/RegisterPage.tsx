@@ -54,7 +54,7 @@ export function RegisterPage() {
           <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-600">
             <Target className="h-6 w-6 text-white" />
           </div>
-          <span className="text-xl font-bold text-gray-900">EMP Performance</span>
+          <span className="text-xl font-bold text-gray-900">Pinaka Performance</span>
         </div>
 
         <div className="rounded-xl border border-gray-200 bg-white p-6 shadow-sm">

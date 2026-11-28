@@ -219,7 +219,7 @@ async function start() {
     if (config.runtime.migrateEmpCloudOnStartup) {
       await migrateEmpCloudDB();
     } else {
-      logger.info("EmpCloud startup migration skipped by runtime configuration");
+      logger.info("Pinaka HR startup migration skipped by runtime configuration");
     }
 
     // Initialize performance module database
@@ -282,7 +282,7 @@ async function closeRuntimeDependencies(): Promise<void> {
     await closeJobQueues();
   });
   await attempt("performance database", closeDB);
-  await attempt("EmpCloud database", closeEmpCloudDB);
+  await attempt("Pinaka HR database", closeEmpCloudDB);
 
   if (errors.length > 0) {
     throw new AggregateError(errors, "One or more runtime dependencies failed to close");
